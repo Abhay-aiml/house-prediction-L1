@@ -28,4 +28,4 @@
 - Extreme houses are predicted poorly
 
 ## What I learned
-encoding categories, log transforms, reading residual plots, why one metric isn't enough
+encoding categories, log transforms, reading residual plots, why one metric isn't enough.
